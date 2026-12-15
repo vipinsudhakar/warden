@@ -128,7 +128,11 @@ Tests/                unit tests
 build.sh              builds and installs Warden.app
 ```
 
-Run the tests with `swift test`.
+Run the tests with `swift test`. If you only have the Command Line Tools and it says `TestingMacros` can't be found, point Swift at the plugin:
+
+```bash
+swift test -Xswiftc -plugin-path -Xswiftc /Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing
+```
 
 ## Uninstall
 
